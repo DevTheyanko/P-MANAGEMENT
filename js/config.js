@@ -59,7 +59,7 @@ export const CONFIG = {
   // al PIN de entrada de cada persona — es un segundo candado aparte.
   PINES_ADMIN: {
     Gaston: 'cd2b35beb500019c44af76b06ceb975d0934529d568738b25a1e65f1c419b9dd',
-    Jean: 'cd2b35beb500019c44af76b06ceb975d0934529d568738b25a1e65f1c419b9dd',
+    Jean: '28312522881c7effecd63eb144d728253281d17d949c7945f349a2237192402d',
     Deibis: 'cd2b35beb500019c44af76b06ceb975d0934529d568738b25a1e65f1c419b9dd',
     Alfredo: 'cd2b35beb500019c44af76b06ceb975d0934529d568738b25a1e65f1c419b9dd',
     Midgalia: 'cd2b35beb500019c44af76b06ceb975d0934529d568738b25a1e65f1c419b9dd',
