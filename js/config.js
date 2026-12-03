@@ -1,9 +1,3 @@
-// =====================================================================
-//  CONFIGURACIÓN — este es el ÚNICO archivo que necesitas editar.
-//  Los usuarios de la app no pueden ver ni cambiar estos valores
-//  desde la interfaz.
-//  Guía completa en GUIA.md (paso 2 y 3).
-// =====================================================================
 
 export const CONFIG = {
   APP_NAME: 'P Management',
@@ -16,9 +10,7 @@ export const CONFIG = {
   // este valor y toda la app se repinta con ese color, en ambos temas.
   BRAND_COLOR: '#FF0000',
 
-  // ── Google Sheets ────────────────────────────────────────────────
-  // El ID está en la URL del Sheet:
-  // https://docs.google.com/spreadsheets/d/  ESTE_ES_EL_ID  /edit
+
   SPREADSHEET_ID: '1wRLsrW2Bi3GqgizUzD2QHh90doExn6jEmBFv5uy5POc',
 
   // Cuenta de servicio de Google Cloud (archivo JSON que descargas al
@@ -40,11 +32,10 @@ export const CONFIG = {
   // Solo estos nombres pueden entrar (ya no se puede escribir uno libre).
   // Cada persona necesita SU PIN para entrar — lo define abajo, en PINES_LOGIN.
 
-  USUARIOS: ['Gaston', 'Jean', 'Laura', 'Eduardo', 'Midgalia', 'Admin'],
+  USUARIOS: ['Gaston', 'Jean', 'Deibis', 'Alfredo', 'Midgalia', 'Laura'],
+  USUARIOS: ['Gaston', 'Jean', 'Deibis', 'Alfredo', 'Midgalia', 'Admin'],
 
-  // Sal única de esta instalación para proteger los PIN (ver GUIA.md, paso 4).
-  // Cambiarla invalida TODOS los hashes de abajo (habría que regenerarlos).
-  // Genera la tuya propia al publicar — no dejes esta de fábrica.
+ 
   PIN_SALT: 'd6391d54a7702c952de291e16fdd0c0f',
 
   // PIN para ENTRAR a la app con cada nombre (obligatorio). Se guarda como
@@ -54,27 +45,28 @@ export const CONFIG = {
   // corresponden TODOS al PIN de ejemplo 2580 — para darle a alguien su
   // propio PIN, genera su hash como en GUIA.md (paso 4) y reemplaza su línea.
   PINES_LOGIN: {
-    Gaston: '62120fd71db781dd1d4684edc19b69d21b2e6cb08359d22dc976fe3bbd0aa193
-    Jean: '6406d01e7e3bd1c866387b998da1b2506fc9e15afe2bdc2636a4fb2b86b480c0',
-    Laura: '62120fd71db781dd1d4684edc19b69d21b2e6cb08359d22dc976fe3bbd0aa193',
-    Eduardo: '62120fd71db781dd1d4684edc19b69d21b2e6cb08359d22dc976fe3bbd0aa193',
-    Midgalia: '62120fd71db781dd1d4684edc19b69d21b2e6cb08359d22dc976fe3bbd0aa193',
-    Admin: '62120fd71db781dd1d4684edc19b69d21b2e6cb08359d22dc976fe3bbd0aa193',
+ 
+    Gaston: '973b8192c7b3392fad63fa13c11f5a7ef6b63e4e877a106ff52d339f80ab5aac',
+    Jean: '973b8192c7b3392fad63fa13c11f5a7ef6b63e4e877a106ff52d339f80ab5aac',
+    Deibis: '973b8192c7b3392fad63fa13c11f5a7ef6b63e4e877a106ff52d339f80ab5aac',
+    Alfredo: '973b8192c7b3392fad63fa13c11f5a7ef6b63e4e877a106ff52d339f80ab5aac',
+    Midgalia: '973b8192c7b3392fad63fa13c11f5a7ef6b63e4e877a106ff52d339f80ab5aac',
+    Laura: '973b8192c7b3392fad63fa13c11f5a7ef6b63e4e877a106ff52d339f80ab5aac',
   },
 
   // PIN para entrar en MODO ADMINISTRADOR una vez ya adentro de la app
   // (gestionar productos, metas, pedidos y correcciones). Puede ser igual o distinto
   // al PIN de entrada de cada persona — es un segundo candado aparte.
   PINES_ADMIN: {
-    Gaston: '3a3c81317ba49888d4b114d03617c0512e135a430e50c4435087b2968c5631b5',
-    Jean: '3a3c81317ba49888d4b114d03617c0512e135a430e50c4435087b2968c5631b5',
-    Laura: '3a3c81317ba49888d4b114d03617c0512e135a430e50c4435087b2968c5631b5',
-    Eduardo: '3a3c81317ba49888d4b114d03617c0512e135a430e50c4435087b2968c5631b5',
-    Midgalia: '3a3c81317ba49888d4b114d03617c0512e135a430e50c4435087b2968c5631b5',
-    Admin: '3a3c81317ba49888d4b114d03617c0512e135a430e50c4435087b2968c5631b5',
+    Gaston: 'cd2b35beb500019c44af76b06ceb975d0934529d568738b25a1e65f1c419b9dd',
+    Jean: 'cd2b35beb500019c44af76b06ceb975d0934529d568738b25a1e65f1c419b9dd',
+    Deibis: 'cd2b35beb500019c44af76b06ceb975d0934529d568738b25a1e65f1c419b9dd',
+    Alfredo: 'cd2b35beb500019c44af76b06ceb975d0934529d568738b25a1e65f1c419b9dd',
+    Midgalia: 'cd2b35beb500019c44af76b06ceb975d0934529d568738b25a1e65f1c419b9dd',
+    Laura: 'cd2b35beb500019c44af76b06ceb975d0934529d568738b25a1e65f1c419b9dd',
   },
   // PIN para cualquiera que no esté en la lista de arriba. Ejemplo: 2580
-  PIN_ADMIN_DEFECTO: '62120fd71db781dd1d4684edc19b69d21b2e6cb08359d22dc976fe3bbd0aa193',
+    PIN_ADMIN_DEFECTO: 'cd2b35beb500019c44af76b06ceb975d0934529d568738b25a1e65f1c419b9dd',
 
   // ── Catálogo ─────────────────────────────────────────────────────
   BASE_NAME: 'Masa Base',
