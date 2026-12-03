@@ -66,7 +66,7 @@ export const CONFIG = {
     Laura: 'cd2b35beb500019c44af76b06ceb975d0934529d568738b25a1e65f1c419b9dd',
   },
   // PIN para cualquiera que no esté en la lista de arriba. Ejemplo: 2580
-    PIN_ADMIN_DEFECTO: 'cd2b35beb500019c44af76b06ceb975d0934529d568738b25a1e65f1c419b9dd',
+    PIN_ADMIN_DEFECTO: '28312522881c7effecd63eb144d728253281d17d949c7945f349a2237192402d',
 
   // ── Catálogo ─────────────────────────────────────────────────────
   BASE_NAME: 'Masa Base',
